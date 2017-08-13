@@ -1,5 +1,6 @@
 ## 1. 서울
 
+- [대학로 그릴타이](http://sarc.io/index.php/forum/free-board/1390)
 - [련남면옥](http://sarc.io/index.php/forum/free-board/1407)
 - [명동 하이디라우](http://sarc.io/index.php/forum/free-board/1450)
 - [상수 노스쇼어 하와이느낌](http://sarc.io/index.php/forum/free-board/1453)
@@ -17,6 +18,7 @@
 - [이수역 브런치 맛집](http://sarc.io/index.php/forum/free-board/1447)
 - [테이스트릿 (이촌동)](http://sarc.io/index.php/forum/free-board/1473)
 - [한우리](http://sarc.io/index.php/forum/free-board/1404)
+- [호무랑 (homuran)](http://sarc.io/index.php/forum/free-board/1373)
 - [홍대 빠네치킨 꼭그닭](http://sarc.io/index.php/forum/free-board/1449)
 
 ## 2. 서울 외
